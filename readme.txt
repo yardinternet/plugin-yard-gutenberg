@@ -2,7 +2,7 @@
 Contributors:      Yard | Digital Agency
 Tags:              block
 Tested up to:      6.7
-Stable tag:        1.11.0
+Stable tag:        1.12.0
 License:           MIT License
 License URI:       https://opensource.org/licenses/MIT
 
