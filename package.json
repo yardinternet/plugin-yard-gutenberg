@@ -19,9 +19,9 @@
 	},
 	"devDependencies": {
 		"@wordpress/scripts": "^31.5.0",
-		"@yardinternet/eslint-config": "^1.2.8",
-		"@yardinternet/prettier-config": "^2.0.8",
-		"@yardinternet/toolkit": "^2.1.6",
+		"@yardinternet/eslint-config": "^1.3.4",
+		"@yardinternet/prettier-config": "^2.1.2",
+		"@yardinternet/toolkit": "^2.2.0",
 		"prettier": "npm:wp-prettier@^3.0.3"
 	},
 	"dependencies": {
@@ -29,9 +29,9 @@
 		"@dnd-kit/sortable": "^10.0.0",
 		"@dnd-kit/utilities": "^3.2.2",
 		"@wordpress/icons": "^11.8.0",
-		"@yardinternet/gutenberg-components": "^1.3.3",
-		"@yardinternet/gutenberg-hooks": "^1.0.5",
-		"@yardinternet/gutenberg-webpack-loaders": "^0.1.2",
+		"@yardinternet/gutenberg-components": "^1.6.0",
+		"@yardinternet/gutenberg-hooks": "^1.1.0",
+		"@yardinternet/gutenberg-webpack-loaders": "^0.2.3",
 		"@yardinternet/table-of-contents": "^0.4.0",
 		"accordion-js": "^3.3.4",
 		"countup.js": "^2.8.0"
