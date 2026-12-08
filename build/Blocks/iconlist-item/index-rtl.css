@@ -1,7 +1,3 @@
-.block-editor-list-view-leaf.is-selected .block-editor-block-icon {
-	color: currentColor !important;
-}
-
 .icon-picker-control-preview-icon {
 	margin-bottom: 1rem;
 	font-size: 3rem;
@@ -59,3 +55,7 @@
 }
 
 .wp-block-yard-iconlist-item{display:flex;align-items:baseline;gap:.5rem}
+.block-editor-list-view-leaf.is-selected .block-editor-block-icon {
+	color: currentColor !important;
+}
+

@@ -1,7 +1,3 @@
-.block-editor-list-view-leaf.is-selected .block-editor-block-icon {
-	color: currentColor !important;
-}
-
 .icon-picker-control-preview-icon {
 	margin-bottom: 1rem;
 	font-size: 3rem;
@@ -43,18 +39,7 @@
 	margin-bottom: 1.5rem;
 }
 
-.yard-component-link {
-	--color-warning: #f00;
-	display: flex;
-
-	.dashicon {
-		text-decoration: none;
-		font-size: 1em;
-		background: transparent;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		color: var(--color-warning);
-	}
+.block-editor-list-view-leaf.is-selected .block-editor-block-icon {
+	color: currentColor !important;
 }
 
